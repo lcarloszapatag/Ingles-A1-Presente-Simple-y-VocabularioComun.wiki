@@ -10,7 +10,7 @@ Welcome to the Ingles-A1-Presente-Simple-y-VocabularioComun wiki!
 7. [Describe tu rutina diaria en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/8.-Tu%E2%80%90presentacion%E2%80%90personal%E2%80%90en%E2%80%90ingles)
 8. [Describe la rutina de alguien en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/8.-Tu%E2%80%90presentacion%E2%80%90personal%E2%80%90en%E2%80%90ingles)
 9. [Preposiciones de lugar en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-10%E2%80%90usa%E2%80%90who%E2%80%90en%E2%80%90preguntas%E2%80%90y%E2%80%90respuestas)
-10. [Usa "who" en preguntas y respuestas](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-10%E2%80%90usa%E2%80%90who%E2%80%90en%E2%80%90preguntas%E2%80%90y%E2%80%90respuestas)
+10. [Preguntas con "wh" en el presente simple](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-10%E2%80%90usa%E2%80%90who%E2%80%90en%E2%80%90preguntas%E2%80%90y%E2%80%90respuestas)
 11. Realiza descripciones usando "there is" y "there are
 12. Proyecto del Curso: [Preséntate en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 
