@@ -13,5 +13,6 @@ Welcome to the Ingles-A1-Presente-Simple-y-VocabularioComun wiki!
 10. [Preguntas con "wh" en el presente simple](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-10%E2%80%90usa%E2%80%90who%E2%80%90en%E2%80%90preguntas%E2%80%90y%E2%80%90respuestas)
 11. [Practica tu "listening" en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 12. [Diferencia entre "have" y "has"](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
+13. [Plurales irregulares en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 
 
