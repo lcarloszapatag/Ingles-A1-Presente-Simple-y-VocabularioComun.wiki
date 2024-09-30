@@ -5,7 +5,7 @@ Welcome to the Ingles-A1-Presente-Simple-y-VocabularioComun wiki!
 2. [Presenta a otras personas en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/2-%22Spelling%22-de-tu-nombre-en-Ingl%C3%A9s) 
 3. [Preséntate en Inglés](https://github.com/lcarloszapatag/Ingles-A1-Presente-Simple-y-VocabularioComun/wiki/Pres%C3%A9ntate-en-Ingl%C3%A9s)
 4. Verbo to be: [Cómo usar el verbo “to be”](https://github.com/lcarloszapatag/Ingles-A1-Presente-Simple-y-VocabularioComun/wiki/C%C3%B3mo-usar-el-verbo-%E2%80%9Cto-be%E2%80%9D)
-5. [Ocupaciones en Inglés: What's your job?](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/5%E2%80%90ocupaciones%E2%80%90en%E2%80%90ingles)
+5. [Presente Simple con otros verbos en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/5%E2%80%90ocupaciones%E2%80%90en%E2%80%90ingles)
 6. Los días de la semana en Inglés: [Days of the Week](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/6%E2%80%90los%E2%80%90dias%E2%80%90de%E2%80%90la%E2%80%90semana%E2%80%90en%E2%80%90ingles)
 7. Usa "is" o "are" en descripciones
 8. Tu presentación personal en Inglés:[Your personal presentation in English](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/8.-Tu%E2%80%90presentacion%E2%80%90personal%E2%80%90en%E2%80%90ingles)
