@@ -1,0 +1,1 @@
+![learning of the courses ](https://dylan06.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F3a4821d9-fa3d-4acd-9f96-ba1a13ee03e8%2FUntitled.png?table=block&id=3a419385-cd2f-4525-9997-ef0f807b24fc&spaceId=221b3f82-304c-4d99-8a5c-30b930e74c1d&width=1010&userId=&cache=v2)
