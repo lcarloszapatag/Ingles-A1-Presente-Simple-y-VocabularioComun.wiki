@@ -20,7 +20,7 @@ Welcome to the Ingles-A1-Presente-Simple-y-VocabularioComun wiki!
 17. [Cuándo usar "a" y "an"](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 18. [Expresa preferencias con "like" y "don't like"](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 19. [Ejercicios adicionales de gramática en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
-20. [Ahora dominas el Presente Simple en Inglés(https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
+20. [Ahora dominas el Presente Simple en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 
 
 
