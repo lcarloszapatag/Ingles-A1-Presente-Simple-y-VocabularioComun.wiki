@@ -1,10 +1,10 @@
 Welcome to the Ingles-A1-Presente-Simple-y-VocabularioComun wiki!
 
 ## Notes
-1. [Inglés Básico para Principiantes](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/1.ingles%E2%80%90basico%E2%80%90para%E2%80%90principiantes)
-2. [Spelling" de tu nombre en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/2-%22Spelling%22-de-tu-nombre-en-Ingl%C3%A9s) 
-3. [Numeros en ingles](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/3.-Numeros-en-ingles)
-4. Pregunta y responde la edad en Inglés: [How old are you?](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/4%E2%80%90pregunta%E2%80%90y%E2%80%90responde%E2%80%90la%E2%80%90edad%E2%80%90en%E2%80%90ingles%E2%80%90how%E2%80%90old%E2%80%90are)
+1. [Welcome to Class](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/1.ingles%E2%80%90basico%E2%80%90para%E2%80%90principiantes)
+2. [Presenta a otras personas en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/2-%22Spelling%22-de-tu-nombre-en-Ingl%C3%A9s) 
+3. Preséntate en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/3.-Numeros-en-ingles)
+4. Verbo to be: [Cómo usar el verbo “to be”](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/4%E2%80%90pregunta%E2%80%90y%E2%80%90responde%E2%80%90la%E2%80%90edad%E2%80%90en%E2%80%90ingles%E2%80%90how%E2%80%90old%E2%80%90are)
 5. [Ocupaciones en Inglés: What's your job?](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/5%E2%80%90ocupaciones%E2%80%90en%E2%80%90ingles)
 6. Los días de la semana en Inglés: [Days of the Week](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/6%E2%80%90los%E2%80%90dias%E2%80%90de%E2%80%90la%E2%80%90semana%E2%80%90en%E2%80%90ingles)
 7. Usa "is" o "are" en descripciones
