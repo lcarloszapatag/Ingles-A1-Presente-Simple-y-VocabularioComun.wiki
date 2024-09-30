@@ -16,11 +16,11 @@ Welcome to the Ingles-A1-Presente-Simple-y-VocabularioComun wiki!
 13. [Plurales irregulares en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 14. [Practica con verbos en presente simple](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 15. [Practica con verbos en presente simple](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
-16. [Verbos imperativos en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
-17. [Verbos imperativos en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
-18. [Verbos imperativos en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
-19. [Verbos imperativos en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
-20. [Verbos imperativos en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
+16. [Cómo usar "and" y "but"](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
+17. [Cuándo usar "a" y "an"](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
+18. [Expresa preferencias con "like" y "don't like"](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
+19. [Ejercicios adicionales de gramática en Inglés](https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
+20. [Ahora dominas el Presente Simple en Inglés(https://github.com/lcarloszapatag/ingles-a1-principiantes-Platzi/wiki/%E2%80%90-12.-Presentate%E2%80%90en%E2%80%90ingles)
 
 
 
